@@ -1,8 +1,5 @@
 # A Longitudinal Clinical Reasoning Framework for Hospital Readmission Prediction
 
-This repository contains the source code and supplementary data files accompanying our paper:
-
-**A Longitudinal Clinical Reasoning Framework for Hospital Readmission Prediction**
 
 ## Repository Contents
 
