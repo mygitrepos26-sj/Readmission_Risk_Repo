@@ -1,0 +1,242 @@
+parameter_name = "respiratory_rate"
+
+label_names = [
+    "Respiratory Rate",
+    "Respiratory Rate (spontaneous)",
+    "Respiratory Rate (Total)",
+    "Respiratory Rate Set",
+    "Respiratory Rate (Set)"
+]
+
+valid_units = [
+    "insp/min",
+    "bpm",
+    "breaths/min"
+]
+
+
+
+output_file = output_dir / "chart_respiratory.csv"
+
+parameter_name = "heart_rate"
+
+label_names = [
+    "Heart Rate"
+]
+
+valid_units = [
+    "bpm",
+    "beats/min"
+]
+
+
+parameter_name = "spo2"
+
+label_names = [
+    "SpO2",
+    "SpO2 Desat Limit"
+]
+
+valid_units = [
+    "%",
+    "percent"
+]
+
+
+
+
+parameter_name = "respiratory_rate"
+
+label_names = [
+    "Respiratory Rate",
+    "Respiratory Rate (spontaneous)",
+    "Respiratory Rate (Total)",
+    "Respiratory Rate Set",
+    "Respiratory Rate (Set)"
+]
+
+valid_units = [
+    "insp/min",
+    "bpm",
+    "breaths/min"
+]
+
+
+
+output_file = output_dir / "chart_respiratory.csv"
+
+parameter_name = "heart_rate"
+
+label_names = [
+    "Heart Rate"
+]
+
+valid_units = [
+    "bpm",
+    "beats/min"
+]
+
+
+parameter_name = "spo2"
+
+label_names = [
+    "SpO2",
+    "SpO2 Desat Limit"
+]
+
+valid_units = [
+    "%",
+    "percent"
+]
+
+
+
+
+CONFIG = {
+    "parameter_name": "respiratory_rate",
+
+    "input_file": (
+        "structured_parameters/respiratory_rate/chart_respiratory.csv"
+    ),
+
+    "admission_file": "MIMICIII_readmission_HADM_IDs.xlsx",
+
+    "output_file": (
+        "structured_parameters/respiratory_rate/daywise_respiratory_rate.xlsx"
+    ),
+
+    # Unit conversion
+    "unit_conversion_required": False,
+
+    "unit_conversion": {
+        # Example for temperature:
+        # "c": lambda x: x,
+        # "f": lambda x: (x - 32) * 5 / 9
+    },
+
+    # Worst-value selection rule
+    "selection_rule": "range_deviation",
+    # Options: range_deviation / maximum / minimum / target_deviation
+
+    "low_norm": 12,
+    "high_norm": 20,
+
+    "target_value": None
+}
+
+
+
+CONFIG = {
+    "parameter_name": "spo2",
+
+    "input_file": (
+        "structured_parameters/spo2/chart_spo2.csv"
+    ),
+
+    "admission_file": "MIMICIII_readmission_HADM_IDs.xlsx",
+
+    "output_file": (
+        "structured_parameters/spo2/daywise_spo2.xlsx"
+    ),
+
+    "unit_conversion_required": False,
+
+    "unit_conversion": {},
+
+    "selection_rule": "range_deviation",
+
+    "low_norm": 95,
+    "high_norm": 100,
+
+    "target_value": None
+}
+
+
+
+CONFIG = {
+
+    # Parameter name (use lowercase with underscores)
+    "parameter_name": "fio2",
+
+    # Extraction configuration
+    "labels": [
+        "FIO2",
+        "FiO2 Set",
+        "FiO2 (Analyzed)"
+    ],
+
+    "valid_units": [
+        "%"
+    ],
+
+    # Normal range
+    "low_norm": 21,
+    "high_norm": 100,
+
+    # Worst-value selection
+    "selection_rule": "range_deviation",
+    # range_deviation / maximum / minimum / target_deviation
+
+    "target_value": None,
+
+    # Unit conversion
+    "unit_conversion_required": False,
+
+    "unit_conversion": {
+        # Example:
+        # "c": lambda x: x,
+        # "f": lambda x: (x - 32) * 5 / 9
+    }
+}
+
+
+
+
+
+
+CONFIG = {
+    "parameter_name": "gcs",
+
+    "labels": {
+        "total": ["GCS Total"],
+        "eye": ["GCS - Eye Opening"],
+        "verbal": ["GCS - Verbal Response"],
+        "motor": ["GCS - Motor Response"]
+    },
+
+    "valid_units": None,
+
+    "low_norm": 15,
+    "high_norm": 15,
+
+    "selection_rule": "minimum",
+    "target_value": None,
+
+    "unit_conversion_required": False,
+    "unit_conversion": {},
+
+    # Select parameter-specific processing
+    "processing_function": "gcs"
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

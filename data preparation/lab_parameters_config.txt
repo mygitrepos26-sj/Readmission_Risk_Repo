@@ -1,0 +1,445 @@
+LAB_CONFIG = {
+    "name": "WBC",
+
+    "labels": [
+        "WBC",
+        "WBC (4-11,000)",
+        "WBC 4.0-11.0",
+        "WhiteBloodC 4.0-11.0",
+        "WBC Count :: Blood",
+        "White Blood Cells :: Blood"
+    ],
+
+    "valid_units": ["k/ul"],
+
+    # Options: "distance", "max", "min"
+    "aggregation": "distance",
+
+    # Required only for aggregation = "distance"
+    "low_norm": 4,
+    "high_norm": 11
+}
+
+
+
+LAB_CONFIG = {
+    "name": "Platelet",
+
+    "labels": [
+        "Platelets",
+        "Platelet Count",
+        "Platelet (150-440)",
+        "Platelet Count :: Blood"
+    ],
+
+    "valid_units": ["k/ul"],
+
+    # Worst-of-day = LOWEST (thrombocytopenia risk)
+    "aggregation": "min"
+}
+
+LAB_CONFIG = {
+    "name": "Creatinine",
+    "labels": [
+        "Creatinine",
+        "Creatinine (0-1.3)",
+        "Creatinine :: Blood"
+    ],
+    "valid_units": ["mg/dl"],
+    "aggregation": "max"
+}
+
+
+not much-------------------------------------------------------------------------
+LAB_CONFIG = {
+    "name": "PaO2",
+
+    "labels": [
+        "Arterial PaO2",
+        "PAO2"
+    ],
+
+    "valid_units": ["mmhg"],
+
+    # Worst-of-day = LOWEST (hypoxemia risk)
+    "aggregation": "min"
+}
+-------------------------------------------------------------------------
+
+LAB_CONFIG = {
+    "name": "Lactate",
+
+    "labels": [
+        "Lactic Acid",
+        "Lactic Acid(0.5-2.0)",
+        "Lactate :: Blood"
+    ],
+
+    "valid_units": ["mmol/l"],
+
+    # Worst-of-day = HIGHEST (tissue hypoxia / shock)
+    "aggregation": "max"
+}
+
+
+
+LAB_CONFIG = {
+    "name": "BUN",
+
+    "labels": [
+        "BUN",
+        "BUN (6-20)",
+        "Urea Nitrogen :: Blood"
+    ],
+
+    "valid_units": ["mg/dl"],
+
+    # Worst-of-day = HIGHEST (renal dysfunction)
+    "aggregation": "max"
+}
+
+
+LAB_CONFIG = {
+    "name": "AST",
+
+    "labels": [
+        "AST",
+        "Asparate Aminotransferase (AST) :: Blood"
+    ],
+
+    "valid_units": ["IU/L"],
+
+    # Worst-of-day = HIGHEST (hepatic injury)
+    "aggregation": "max"
+}
+
+
+LAB_CONFIG = {
+    "name": "ALT",
+
+    "labels": [
+        "ALT",
+        "Alanine Aminotransferase (ALT) :: Blood"
+    ],
+
+    "valid_units": ["IU/L"],
+
+    # Worst-of-day = HIGHEST (hepatic injury)
+    "aggregation": "max"
+}
+
+
+
+
+
+LAB_CONFIG = {
+    "name": "Albumin",
+
+    "labels": [
+        "Albumin",
+        "Albumin (>3.2)",
+        "Albumin :: Blood"
+    ],
+
+    "valid_units": ["g/dL"],
+
+    # Worst-of-day = LOWEST (hypoalbuminemia)
+    "aggregation": "min"
+}
+
+
+LAB_CONFIG = {
+    "name": "Hemoglobin",
+
+    "labels": [
+        "Hemoglobin",
+        "Hemoglobin :: Blood"
+    ],
+
+    "valid_units": ["g/dl"],
+
+    # Worst-of-day = LOWEST (anemia, reduced oxygen delivery)
+    "aggregation": "min"
+}
+
+
+LAB_CONFIG = {
+    "name": "INR",
+
+    "labels": [
+        "INR",
+        "INR (2-4 ref. range)",
+        "INR(PT) :: Blood"
+    ],
+
+    "valid_units": [""],
+
+    # Worst-of-day = HIGHEST (coagulopathy risk)
+    "aggregation": "max"
+}
+
+
+LAB_CONFIG = {
+    "name": "pH",
+
+    "labels": [
+        "Arterial pH",
+        "Art.pH",
+        "PH (Arterial)",
+        "pH :: Blood"
+    ],
+
+    "valid_units": ["units"],
+
+    # Worst-of-day = FARTHEST FROM NORMAL
+    "aggregation": "distance",
+
+    "low_norm": 7.35,
+    "high_norm": 7.45
+}
+
+
+
+LAB_CONFIG = {
+    "name": "HCO3",
+
+    "labels": [
+        "Bicarbonate :: Blood",
+        "HCO3 (serum)"
+    ],
+
+    "valid_units": ["mEq/L"],
+
+    # Worst-of-day = FARTHEST FROM NORMAL
+    "aggregation": "distance",
+
+    "low_norm": 22,
+    "high_norm": 26
+}
+
+
+
+LAB_CONFIG = {
+    "name": "Glucose",
+
+    "labels": [
+        "Glucose (70-105)",
+        "Glucose",
+        "Fingerstick Glucose",
+        "Glucose finger stick",
+        "Glucose (whole blood)",
+        "Glucose (serum)",
+        "Glucose :: Blood"
+    ],
+
+    "valid_units": ["mg/dl", ""],
+
+    # Worst-of-day = FARTHEST FROM NORMAL
+    "aggregation": "distance",
+
+    "low_norm": 70,
+    "high_norm": 180
+}
+
+
+LAB_CONFIG = {
+    "name": "PaCO2",
+    "labels": [
+        "Arterial PaCO2",
+        "Arterial CO2 Pressure"
+    ],
+    "valid_units": ["mmhg"],
+    "aggregation": "distance",
+    "low_norm": 35,
+    "high_norm": 45
+}
+
+
+LAB_CONFIG = {
+    "name": "Bilirubin",
+    "labels": [
+        "Total Bilirubin",
+        "Total Bili (0-1.5)",
+        "Total Bili",
+        "Bilirubin, Total :: Blood"
+    ],
+    "valid_units": ["mg/dl"],
+    # Worst-of-day = HIGHEST
+    "aggregation": "max"
+}
+
+
+
+LAB_CONFIG = {
+    "name": "Sodium",
+
+    "labels": [
+        "Sodium (135-148)",
+        "Sodium",
+        "Sodium (serum)",
+        "Sodium (whole blood)",
+        "Sodium :: Blood",
+        "Sodium, Whole Blood :: Blood"
+    ],
+
+    "valid_units": ["mmol/l", "meq/l"],
+
+    # Worst-of-day = FARTHEST FROM NORMAL
+    "aggregation": "distance",
+
+    "low_norm": 135,
+    "high_norm": 145
+}
+
+
+LAB_CONFIG = {
+    "name": "Potassium",
+
+    "labels": [
+        "Potassium (3.5-5.3)",
+        "Potassium",
+        "Potassium (serum)",
+        "Potassium (whole blood)",
+        "Potassium :: Blood",
+        "Potassium, Whole Blood :: Blood"
+    ],
+
+    "valid_units": ["mmol/l", "mEq/L"],
+
+    # Worst-of-day = FARTHEST FROM NORMAL
+    "aggregation": "distance",
+
+    "low_norm": 3.5,
+    "high_norm": 5.0
+}
+
+
+
+
+LAB_CONFIG = {
+    "name": "Chloride",
+
+    "labels": [
+        "Chloride (100-112)",
+        "Chloride",
+        "Chloride (serum)",
+        "Chloride (whole blood)",
+        "Chloride :: Blood",
+        "Chloride, Whole Blood :: Blood"
+    ],
+
+    "valid_units": ["mmol/l", "meq/l"],
+
+    # Worst-of-day = FARTHEST FROM NORMAL
+    "aggregation": "distance",
+
+    "low_norm": 98,
+    "high_norm": 106
+}
+
+----
+
+
+LAB_CONFIG = {
+    "name": "Magnesium",
+    "labels": [
+        "Magnesium",
+        "Magnesium, Serum",
+        "Magnesium, Blood",
+        "Mg",
+        "Magnesium :: Blood"
+    ],
+    "valid_units": ["mmol/L","mg/dl"],
+    "aggregation": "distance",
+    "low_norm": 1.7,
+    "high_norm": 2.4
+}
+
+LAB_CONFIG = {
+    "name": "Magnesium",
+    "labels": [
+        "Magnesium",
+        "Magnesium, Serum",
+        "Magnesium, Blood",
+        "Mg",
+        "Magnesium :: Blood"
+    ],
+    "valid_units": ["mmol/L", "mg/dL"],
+    "standard_unit": "mg/dL",
+
+    # Conversion factors to standard_unit (mg/dL):
+    # 1 mmol/L Magnesium = 2.4305 mg/dL
+    "unit_conversion_factors": {
+        "mmol/l": 2.4305,
+        "mg/dl": 1.0
+    },
+
+    "aggregation": "distance",
+    "low_norm": 1.7,
+    "high_norm": 2.4
+}
+
+
+
+LAB_CONFIG = {
+    "name": "Calcium",
+
+    "labels": [
+        "Calcium (8.4-10.2)",
+        "Calcium non-ionized",
+        "Calcium",
+        "Calcium, Total :: Blood",
+        "Free Calcium :: Blood"
+    ],
+
+    "valid_units": ["mmol/L", "mg/dl"],
+
+    # Worst-of-day = FARTHEST FROM NORMAL
+    "aggregation": "distance",
+
+    "low_norm": 8.5,
+    "high_norm": 10.5
+}
+
+LAB_CONFIG = {
+    "name": "Calcium",
+
+    "labels": [
+        "Calcium (8.4-10.2)",
+        "Calcium non-ionized",
+        "Calcium",
+        "Calcium, Total :: Blood"
+    ],
+
+    "valid_units": ["mmol/l", "mg/dl"],
+
+    "standard_unit": "mg/dL",
+
+    "unit_conversion_factors": {
+        "mmol/l": 4.008,
+        "mg/dl": 1.0
+    },
+
+    # Worst-of-day = FARTHEST FROM NORMAL
+    "aggregation": "distance",
+
+    "low_norm": 8.5,
+    "high_norm": 10.5
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
