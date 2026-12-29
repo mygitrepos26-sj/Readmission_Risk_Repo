@@ -10,7 +10,7 @@ The repository provides the implementation of the proposed framework, along with
 
 ## Data Availability
 
-The experiments use data from the **MIMIC database**. Due to the data access and sharing restrictions imposed by PhysioNet, the original clinical records cannot be publicly redistributed.
+The experiments use data from the **MIMIC III database**. Due to the data access and sharing restrictions imposed by PhysioNet, the original clinical records cannot be publicly redistributed.
 
 To facilitate reproducibility, we provide the derived cohort information containing:
 
